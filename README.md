@@ -101,18 +101,6 @@ SketchUp 실행 → **창(Window) → 확장 관리자(Extension Manager) → �
 
 ---
 
-## 📚 강의 자료
-
-이 패키지는 다음 강의에서 사용됩니다:
-
-- **목포 건축사회** AI 실무 강좌 (6회차)
-- **한솔 아카데미** AI 마스터클래스
-- **Fastcampus** AI 인테리어 강의
-
-강의 문의: [@hueflow_studio](https://www.instagram.com/hueflow_studio/)
-
----
-
 ## 🙏 크레딧
 
 이 프로젝트는 다음 오픈소스 프로젝트를 기반으로 합니다:
@@ -120,7 +108,9 @@ SketchUp 실행 → **창(Window) → 확장 관리자(Extension Manager) → �
 - **[Tarkiin/SketchUp-MCP](https://github.com/Tarkiin/SketchUp-MCP)** — 원본 코드 (MIT License)
 - **[mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp)** — 최초 SketchUp MCP 컨셉 (MIT License)
 
-한국어화 / 재패키징 / 강의용 가이드 작성 © 2026 Hueflow Studio.
+한국어화 / 재패키징 © 2026 Hueflow Studio.
+
+문의: [@hueflow_studio](https://www.instagram.com/hueflow_studio/)
 
 ## 📜 라이선스
 

@@ -1,0 +1,44 @@
+[project]
+name = "hueflow-sketchup-mcp"
+version = "0.1.1"
+description = "SketchUp을 Claude/Cursor/Gemini에 연결하는 MCP 서버 (한국어 강의용 / SketchUp 2024-2026 호환)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Hueflow Studio", email = "hueflow.studio@gmail.com" },
+]
+keywords = ["mcp", "sketchup", "claude", "3d-modeling", "ai", "korean", "interior", "architecture"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Natural Language :: Korean",
+]
+
+dependencies = [
+    "httpx>=0.27.0",
+    "mcp>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hueflowstudio/hueflow-sketchup-mcp"
+Repository = "https://github.com/hueflowstudio/hueflow-sketchup-mcp"
+Issues = "https://github.com/hueflowstudio/hueflow-sketchup-mcp/issues"
+"Original Project" = "https://github.com/Tarkiin/SketchUp-MCP"
+
+[project.scripts]
+hueflow-sketchup-mcp = "hueflow_sketchup_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hueflow_sketchup_mcp"]
